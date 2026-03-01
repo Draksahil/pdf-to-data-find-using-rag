@@ -1,0 +1,6 @@
+pdfminer.six
+beautifulsoup4
+lxml
+python-dotenv
+pydantic
+
